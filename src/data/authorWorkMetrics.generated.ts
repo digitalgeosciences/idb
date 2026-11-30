@@ -16,12 +16,12 @@ export const authorWorkMetrics: AuthorWorkMetric[] = [
   {
     "authorId": "A5035537771",
     "year": 2020,
-    "citations": 38
+    "citations": 40
   },
   {
     "authorId": "A5035537771",
     "year": 2023,
-    "citations": 30
+    "citations": 31
   },
   {
     "authorId": "A5035537771",
@@ -36,7 +36,7 @@ export const authorWorkMetrics: AuthorWorkMetric[] = [
   {
     "authorId": "A5035537771",
     "year": 2021,
-    "citations": 24
+    "citations": 25
   },
   {
     "authorId": "A5035537771",
@@ -46,7 +46,7 @@ export const authorWorkMetrics: AuthorWorkMetric[] = [
   {
     "authorId": "A5035537771",
     "year": 2021,
-    "citations": 14
+    "citations": 15
   },
   {
     "authorId": "A5035537771",
