@@ -71,6 +71,12 @@ export const topicStats: TopicStats[] = [
     "citations": 0
   },
   {
+    "id": "https://openalex.org/T12100",
+    "name": "Advanced Mathematical Modeling in Engineering",
+    "publications": 3,
+    "citations": 0
+  },
+  {
     "id": "https://openalex.org/T12603",
     "name": "NMR spectroscopy and applications",
     "publications": 2,
@@ -119,8 +125,8 @@ export const topicStats: TopicStats[] = [
     "citations": 0
   },
   {
-    "id": "https://openalex.org/T12100",
-    "name": "Advanced Mathematical Modeling in Engineering",
+    "id": "https://openalex.org/T11558",
+    "name": "Composite Material Mechanics",
     "publications": 2,
     "citations": 0
   },
@@ -209,8 +215,8 @@ export const topicStats: TopicStats[] = [
     "citations": 0
   },
   {
-    "id": "https://openalex.org/T11558",
-    "name": "Composite Material Mechanics",
+    "id": "https://openalex.org/T11948",
+    "name": "Machine Learning in Materials Science",
     "publications": 1,
     "citations": 0
   },
@@ -238,7 +244,7 @@ export const institutionStats: InstitutionStats[] = [
   {
     "id": "https://openalex.org/I134085113",
     "name": "King Fahd University of Petroleum and Minerals",
-    "publications": 43,
+    "publications": 44,
     "citations": 555
   },
   {
@@ -294,6 +300,12 @@ export const institutionStats: InstitutionStats[] = [
     "name": "Yarmouk University",
     "publications": 2,
     "citations": 20
+  },
+  {
+    "id": "https://openalex.org/I35440088",
+    "name": "ETH Zurich",
+    "publications": 2,
+    "citations": 0
   },
   {
     "id": "https://openalex.org/I162577319",
@@ -398,8 +410,8 @@ export const institutionStats: InstitutionStats[] = [
     "citations": 0
   },
   {
-    "id": "https://openalex.org/I35440088",
-    "name": "ETH Zurich",
+    "id": "https://openalex.org/I66752286",
+    "name": "University of Milano-Bicocca",
     "publications": 1,
     "citations": 0
   }

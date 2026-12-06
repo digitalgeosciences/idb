@@ -1647,6 +1647,40 @@ export const worksTable: WorkTableRecord[] = [
     ]
   },
   {
+    "workId": "https://openalex.org/W7171974740",
+    "doi": "https://doi.org/10.5281/zenodo.21717612",
+    "program": "",
+    "primaryAuthorOpenAlexId": "A5035537771",
+    "allAuthorOpenAlexIds": [
+      "A5035537771",
+      "A5022893471",
+      "A5068641652",
+      "A5011011554"
+    ],
+    "firstAuthorLastName": "Tantardini",
+    "allAuthors": [
+      "Christian Tantardini",
+      "Fernando Alonso-Marroquín",
+      "Abdullah Alqubalee",
+      "Eduardo Garzanti"
+    ],
+    "title": "Data and reproducibility files for \"Statistical admissibility and long-wavelength structural convergence determine representative support in granular materials\"",
+    "publicationDate": "2026-07-31",
+    "year": 2026,
+    "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+    "citations": 0,
+    "topics": [
+      "Composite Material Mechanics",
+      "Advanced Mathematical Modeling in Engineering",
+      "Machine Learning in Materials Science"
+    ],
+    "institutions": [
+      "King Fahd University of Petroleum and Minerals",
+      "ETH Zurich",
+      "University of Milano-Bicocca"
+    ]
+  },
+  {
     "workId": "https://openalex.org/W7204931662",
     "doi": "https://doi.org/10.1021/acs.energyfuels.6c01965",
     "program": "",
