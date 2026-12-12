@@ -649,7 +649,7 @@ export const worksTable: WorkTableRecord[] = [
     "publicationDate": "2019-05-23",
     "year": 2019,
     "venue": "Arabian Journal of Geosciences",
-    "citations": 19,
+    "citations": 20,
     "topics": [
       "Geological formations and processes",
       "Hydrocarbon exploration and reservoir analysis",

@@ -20,13 +20,13 @@ export const topicStats: TopicStats[] = [
     "id": "https://openalex.org/T10399",
     "name": "Hydrocarbon exploration and reservoir analysis",
     "publications": 33,
-    "citations": 511
+    "citations": 512
   },
   {
     "id": "https://openalex.org/T10965",
     "name": "Geological formations and processes",
     "publications": 28,
-    "citations": 393
+    "citations": 394
   },
   {
     "id": "https://openalex.org/T11740",
@@ -50,7 +50,7 @@ export const topicStats: TopicStats[] = [
     "id": "https://openalex.org/T13193",
     "name": "Geological Studies and Exploration",
     "publications": 6,
-    "citations": 39
+    "citations": 40
   },
   {
     "id": "https://openalex.org/T13067",
@@ -245,7 +245,7 @@ export const institutionStats: InstitutionStats[] = [
     "id": "https://openalex.org/I134085113",
     "name": "King Fahd University of Petroleum and Minerals",
     "publications": 44,
-    "citations": 553
+    "citations": 554
   },
   {
     "id": "https://openalex.org/I4210143841",
