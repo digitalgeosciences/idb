@@ -943,7 +943,7 @@ export const worksTable: WorkTableRecord[] = [
       "M. Rika Nanda Syahputra",
       "Hassan A. Eltom",
       "Ammar El‐Husseiny",
-      "Michael A. Kaminski",
+      "Michael Anthony Kaminski",
       "Abdullah Alqubalee"
     ],
     "title": "Spatial patterns variations of a burrowed carbonate stratum (ramp carbonates), Upper Jurassic Hanifa Formation, central Saudi Arabia",
@@ -1013,6 +1013,38 @@ export const worksTable: WorkTableRecord[] = [
     ]
   },
   {
+    "workId": "https://openalex.org/W4412890921",
+    "doi": "https://doi.org/10.1515/9783111437040-019",
+    "program": "",
+    "primaryAuthorOpenAlexId": "A5035537771",
+    "allAuthorOpenAlexIds": [
+      "A5035537771",
+      "A5000790686",
+      "A5011750653",
+      "A5059738250"
+    ],
+    "firstAuthorLastName": "Fawad",
+    "allAuthors": [
+      "Manzar Fawad",
+      "Scott Andrew Whattam",
+      "Abdullah Alqubalee",
+      "Ahmed Zarzor Al-Yaseri"
+    ],
+    "title": "513Chapter 19 Various elements of a potential hydrogen system in Saudi Arabia",
+    "publicationDate": "2025-03-29",
+    "year": 2025,
+    "venue": "De Gruyter eBooks",
+    "citations": 1,
+    "topics": [
+      "Hydrocarbon exploration and reservoir analysis",
+      "Geological Studies and Exploration",
+      "Methane Hydrates and Related Phenomena"
+    ],
+    "institutions": [
+      "King Fahd University of Petroleum and Minerals"
+    ]
+  },
+  {
     "workId": "https://openalex.org/W4413307018",
     "doi": "https://doi.org/10.1038/s41598-025-15888-8",
     "program": "",
@@ -1062,7 +1094,7 @@ export const worksTable: WorkTableRecord[] = [
     "allAuthors": [
       "Lamidi Babalola",
       "Abdullah Alqubalee",
-      "Michael A. Kaminski",
+      "Michael Anthony Kaminski",
       "Osman Abdullatif",
       "Mohamed Omar Abouelresh"
     ],
@@ -1209,7 +1241,7 @@ export const worksTable: WorkTableRecord[] = [
       "John D. Humphrey",
       "Khalid A. Al-Ramadan",
       "Jonathan L. Payne",
-      "Michael A. Kaminski",
+      "Michael Anthony Kaminski",
       "Abdullah Alqubalee"
     ],
     "title": "Fish fossil remains from the Khartam Member, Khuff Formation in Central Saudi Arabia: Implications for placement of the Permo/Triassic Boundary",
@@ -1242,7 +1274,7 @@ export const worksTable: WorkTableRecord[] = [
     "firstAuthorLastName": "Babiker",
     "allAuthors": [
       "Jarrah Babiker",
-      "Michael A. Kaminski",
+      "Michael Anthony Kaminski",
       "John D. Humphrey",
       "Khalid A. Al-Ramadan",
       "Jonathan L. Payne",
@@ -1367,7 +1399,7 @@ export const worksTable: WorkTableRecord[] = [
       "Aviandy W. Ismanto",
       "Abdullah Alqubalee",
       "Mohamed Omar Abouelresh",
-      "Michael A. Kaminski",
+      "Michael Anthony Kaminski",
       "Osman Abdullatif"
     ],
     "title": "STABLE ISOTOPE CHEMOSTRATIGRAPHY OF A BIOTURBATED MIDDLE JURASSIC CARBONATE SEQUENCE, CENTRAL SAUDI ARABIA: PALEOTEMPERATURE RECONSTRUCTION, DEPOSITION ENVIRONMENT AND DIAGENETIC INTERPRETATIONS",
@@ -1379,38 +1411,6 @@ export const worksTable: WorkTableRecord[] = [
       "Paleontology and Stratigraphy of Fossils",
       "Geological formations and processes",
       "Geology and Paleoclimatology Research"
-    ],
-    "institutions": [
-      "King Fahd University of Petroleum and Minerals"
-    ]
-  },
-  {
-    "workId": "https://openalex.org/W4412890921",
-    "doi": "https://doi.org/10.1515/9783111437040-019",
-    "program": "",
-    "primaryAuthorOpenAlexId": "A5035537771",
-    "allAuthorOpenAlexIds": [
-      "A5035537771",
-      "A5000790686",
-      "A5011750653",
-      "A5059738250"
-    ],
-    "firstAuthorLastName": "Fawad",
-    "allAuthors": [
-      "Manzar Fawad",
-      "Scott Andrew Whattam",
-      "Abdullah Alqubalee",
-      "Ahmed Zarzor Al-Yaseri"
-    ],
-    "title": "513Chapter 19 Various elements of a potential hydrogen system in Saudi Arabia",
-    "publicationDate": "2025-03-29",
-    "year": 2025,
-    "venue": "De Gruyter eBooks",
-    "citations": 0,
-    "topics": [
-      "Hydrocarbon exploration and reservoir analysis",
-      "Geological Studies and Exploration",
-      "Methane Hydrates and Related Phenomena"
     ],
     "institutions": [
       "King Fahd University of Petroleum and Minerals"

@@ -20,7 +20,7 @@ export const topicStats: TopicStats[] = [
     "id": "https://openalex.org/T10399",
     "name": "Hydrocarbon exploration and reservoir analysis",
     "publications": 33,
-    "citations": 514
+    "citations": 515
   },
   {
     "id": "https://openalex.org/T10965",
@@ -50,7 +50,7 @@ export const topicStats: TopicStats[] = [
     "id": "https://openalex.org/T13193",
     "name": "Geological Studies and Exploration",
     "publications": 6,
-    "citations": 40
+    "citations": 41
   },
   {
     "id": "https://openalex.org/T13067",
@@ -155,6 +155,12 @@ export const topicStats: TopicStats[] = [
     "citations": 7
   },
   {
+    "id": "https://openalex.org/T10995",
+    "name": "Methane Hydrates and Related Phenomena",
+    "publications": 1,
+    "citations": 1
+  },
+  {
     "id": "https://openalex.org/T10615",
     "name": "Granular flow and fluidized beds",
     "publications": 1,
@@ -165,12 +171,6 @@ export const topicStats: TopicStats[] = [
     "name": "Aeolian processes and effects",
     "publications": 1,
     "citations": 1
-  },
-  {
-    "id": "https://openalex.org/T10995",
-    "name": "Methane Hydrates and Related Phenomena",
-    "publications": 1,
-    "citations": 0
   },
   {
     "id": "https://openalex.org/T11986",
@@ -245,7 +245,7 @@ export const institutionStats: InstitutionStats[] = [
     "id": "https://openalex.org/I134085113",
     "name": "King Fahd University of Petroleum and Minerals",
     "publications": 44,
-    "citations": 556
+    "citations": 557
   },
   {
     "id": "https://openalex.org/I4210143841",
