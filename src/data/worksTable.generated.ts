@@ -1521,7 +1521,7 @@ export const worksTable: WorkTableRecord[] = [
     "primaryAuthorOpenAlexId": "A5035537771",
     "allAuthorOpenAlexIds": [
       "A5035537771",
-      "A5136137359",
+      "A5087940859",
       "A5059738250"
     ],
     "firstAuthorLastName": "Fatah",
@@ -1573,7 +1573,8 @@ export const worksTable: WorkTableRecord[] = [
       "Advanced Mathematical Modeling in Engineering"
     ],
     "institutions": [
-      "King Fahd University of Petroleum and Minerals"
+      "King Fahd University of Petroleum and Minerals",
+      "University of Milano-Bicocca"
     ]
   },
   {

@@ -302,6 +302,12 @@ export const institutionStats: InstitutionStats[] = [
     "citations": 20
   },
   {
+    "id": "https://openalex.org/I66752286",
+    "name": "University of Milano-Bicocca",
+    "publications": 2,
+    "citations": 0
+  },
+  {
     "id": "https://openalex.org/I35440088",
     "name": "ETH Zurich",
     "publications": 2,
@@ -406,12 +412,6 @@ export const institutionStats: InstitutionStats[] = [
   {
     "id": "https://openalex.org/I28407311",
     "name": "University of Manchester",
-    "publications": 1,
-    "citations": 0
-  },
-  {
-    "id": "https://openalex.org/I66752286",
-    "name": "University of Milano-Bicocca",
     "publications": 1,
     "citations": 0
   }
