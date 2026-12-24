@@ -1481,7 +1481,7 @@ export const worksTable: WorkTableRecord[] = [
     "title": "Thalassinoides CT scan - Multiple sizes",
     "publicationDate": "2025-12-18",
     "year": 2025,
-    "venue": "OSF Preprints (OSF Preprints)",
+    "venue": "Open Science Framework",
     "citations": 0,
     "topics": [
       "Paleontology and Stratigraphy of Fossils",
