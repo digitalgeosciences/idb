@@ -14919,13 +14919,13 @@
         "currency": "CHF",
         "value_usd": 2728
       },
-      "fwci": 2.2394,
+      "fwci": 2.2141,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 11,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.87583728,
+        "value": 0.87438424,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -27803,1032 +27803,6 @@
       "created_date": "2021-12-31T00:00:00"
     },
     {
-      "id": "https://openalex.org/W4412890921",
-      "doi": "https://doi.org/10.1515/9783111437040-019",
-      "title": "513Chapter 19 Various elements of a potential hydrogen system in Saudi Arabia",
-      "display_name": "513Chapter 19 Various elements of a potential hydrogen system in Saudi Arabia",
-      "alternate_titles": [],
-      "publication_year": 2025,
-      "publication_date": "2025-03-29",
-      "publication_date_precision": "day",
-      "ids": {
-        "openalex": "https://openalex.org/W4412890921",
-        "doi": "https://doi.org/10.1515/9783111437040-019"
-      },
-      "language": "en",
-      "primary_location": {
-        "id": "doi:10.1515/9783111437040-019",
-        "doi": "https://doi.org/10.1515/9783111437040-019",
-        "is_oa": false,
-        "landing_page_url": "https://doi.org/10.1515/9783111437040-019",
-        "pdf_url": null,
-        "source": {
-          "id": "https://openalex.org/S4306463091",
-          "display_name": "De Gruyter eBooks",
-          "issn_l": null,
-          "issn": null,
-          "is_oa": false,
-          "is_in_doaj": false,
-          "is_core": false,
-          "is_suspected_hijacked": false,
-          "listed_in": [],
-          "host_organization": "https://openalex.org/P4310313990",
-          "host_organization_name": "De Gruyter",
-          "host_organization_lineage": [
-            "https://openalex.org/P4310313990"
-          ],
-          "host_organization_lineage_names": [
-            "De Gruyter"
-          ],
-          "type": "ebook platform"
-        },
-        "license": null,
-        "license_id": null,
-        "version": "publishedVersion",
-        "is_accepted": true,
-        "is_published": true,
-        "raw_source_name": "Natural Hydrogen Systems",
-        "raw_type": "book-chapter"
-      },
-      "parent_works": [
-        {
-          "id": "https://openalex.org/W4412891011",
-          "display_name": "Natural Hydrogen Systems: Properties, Occurrences, Generation Mechanisms, Exploration, Storage and Transportation",
-          "link_type": "subwork"
-        }
-      ],
-      "lineage": [
-        "https://openalex.org/W4412890921",
-        "https://openalex.org/W4412891011"
-      ],
-      "child_works_count": 0,
-      "pull_notice_works": [],
-      "type": "book-chapter",
-      "is_traditional": true,
-      "indexed_in": [
-        "crossref"
-      ],
-      "open_access": {
-        "is_oa": false,
-        "oa_status": "closed",
-        "oa_url": null,
-        "any_repository_has_fulltext": false
-      },
-      "authorships": [
-        {
-          "author_position": "first",
-          "author": {
-            "id": "https://openalex.org/A5000790686",
-            "display_name": "Manzar Fawad",
-            "type": null,
-            "orcid": "https://orcid.org/0000-0001-6835-7442",
-            "observed_orcids": [
-              "https://orcid.org/0000-0001-6835-7442"
-            ]
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [
-            {
-              "id": "https://openalex.org/I134085113",
-              "display_name": "King Fahd University of Petroleum and Minerals",
-              "ror": "https://ror.org/03yez3163",
-              "country_code": "SA",
-              "type": "education",
-              "lineage": [
-                "https://openalex.org/I134085113"
-              ]
-            }
-          ],
-          "countries": [
-            "SA"
-          ],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "Manzar Fawad",
-          "raw_affiliation_strings": [
-            "Center for Integrative Petroleum Research, King Fahd University of Petroleum and Minerals , Building 78, Academic Belt Road , Dhahran , Saudi Arabia ,"
-          ],
-          "raw_orcid": null,
-          "affiliations": [
-            {
-              "raw_affiliation_string": "Center for Integrative Petroleum Research, King Fahd University of Petroleum and Minerals , Building 78, Academic Belt Road , Dhahran , Saudi Arabia ,",
-              "institution_ids": [
-                "https://openalex.org/I134085113"
-              ]
-            }
-          ]
-        },
-        {
-          "author_position": "middle",
-          "author": {
-            "id": "https://openalex.org/A5011750653",
-            "display_name": "Scott Andrew Whattam",
-            "type": null,
-            "orcid": "https://orcid.org/0000-0001-9193-9002",
-            "observed_orcids": [
-              "https://orcid.org/0000-0001-9193-9002"
-            ]
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [
-            {
-              "id": "https://openalex.org/I134085113",
-              "display_name": "King Fahd University of Petroleum and Minerals",
-              "ror": "https://ror.org/03yez3163",
-              "country_code": "SA",
-              "type": "education",
-              "lineage": [
-                "https://openalex.org/I134085113"
-              ]
-            }
-          ],
-          "countries": [
-            "SA"
-          ],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "Scott Andrew Whattam",
-          "raw_affiliation_strings": [
-            "Department of Geosciences, King Fahd University of Petroleum and Minerals , 4615, Tihama St., Rawdah Courts , Dhahran , Saudi Arabia , ,"
-          ],
-          "raw_orcid": null,
-          "affiliations": [
-            {
-              "raw_affiliation_string": "Department of Geosciences, King Fahd University of Petroleum and Minerals , 4615, Tihama St., Rawdah Courts , Dhahran , Saudi Arabia , ,",
-              "institution_ids": [
-                "https://openalex.org/I134085113"
-              ]
-            }
-          ]
-        },
-        {
-          "author_position": "middle",
-          "author": {
-            "id": "https://openalex.org/A5035537771",
-            "display_name": "Abdullah Alqubalee",
-            "type": null,
-            "orcid": "https://orcid.org/0000-0002-0543-9026",
-            "observed_orcids": [
-              "https://orcid.org/0000-0002-0543-9026"
-            ]
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [
-            {
-              "id": "https://openalex.org/I134085113",
-              "display_name": "King Fahd University of Petroleum and Minerals",
-              "ror": "https://ror.org/03yez3163",
-              "country_code": "SA",
-              "type": "education",
-              "lineage": [
-                "https://openalex.org/I134085113"
-              ]
-            }
-          ],
-          "countries": [
-            "SA"
-          ],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "Abdullah Alqubalee",
-          "raw_affiliation_strings": [
-            "Center for Integrative Petroleum Research, King Fahd University of Petroleum and Minerals , Building 78, Academic Belt Road , Dhahran , Saudi Arabia ,"
-          ],
-          "raw_orcid": null,
-          "affiliations": [
-            {
-              "raw_affiliation_string": "Center for Integrative Petroleum Research, King Fahd University of Petroleum and Minerals , Building 78, Academic Belt Road , Dhahran , Saudi Arabia ,",
-              "institution_ids": [
-                "https://openalex.org/I134085113"
-              ]
-            }
-          ]
-        },
-        {
-          "author_position": "last",
-          "author": {
-            "id": "https://openalex.org/A5059738250",
-            "display_name": "Ahmed Zarzor Al-Yaseri",
-            "type": null,
-            "orcid": "https://orcid.org/0000-0001-9094-1258",
-            "observed_orcids": [
-              "https://orcid.org/0000-0001-9094-1258"
-            ]
-          },
-          "acted_on_behalf_of": [],
-          "institutions": [
-            {
-              "id": "https://openalex.org/I134085113",
-              "display_name": "King Fahd University of Petroleum and Minerals",
-              "ror": "https://ror.org/03yez3163",
-              "country_code": "SA",
-              "type": "education",
-              "lineage": [
-                "https://openalex.org/I134085113"
-              ]
-            }
-          ],
-          "countries": [
-            "SA"
-          ],
-          "is_corresponding": false,
-          "contributor_roles": [],
-          "raw_author_name": "Ahmed Al-Yaseri",
-          "raw_affiliation_strings": [
-            "Center for Integrative Petroleum Research, King Fahd University of Petroleum and Minerals , Building 78, Academic Belt Road , Dhahran , Saudi Arabia ,"
-          ],
-          "raw_orcid": null,
-          "affiliations": [
-            {
-              "raw_affiliation_string": "Center for Integrative Petroleum Research, King Fahd University of Petroleum and Minerals , Building 78, Academic Belt Road , Dhahran , Saudi Arabia ,",
-              "institution_ids": [
-                "https://openalex.org/I134085113"
-              ]
-            }
-          ]
-        }
-      ],
-      "institutions": [],
-      "countries_distinct_count": 1,
-      "institutions_distinct_count": 1,
-      "corresponding_author_ids": [],
-      "corresponding_institution_ids": [
-        "https://openalex.org/I134085113"
-      ],
-      "apc_list": null,
-      "apc_paid": null,
-      "fwci": 1.1751,
-      "is_authors_truncated": false,
-      "has_fulltext": false,
-      "cited_by_count": 1,
-      "reviewed_by_count": 0,
-      "citation_normalized_percentile": {
-        "value": 0.73273273,
-        "is_in_top_1_percent": false,
-        "is_in_top_10_percent": false
-      },
-      "cited_by_percentile_year": {
-        "min": 68,
-        "max": 78
-      },
-      "biblio": {
-        "volume": null,
-        "issue": null,
-        "first_page": "513",
-        "last_page": "536"
-      },
-      "is_retracted": false,
-      "is_pulled": false,
-      "has_ai_disclosure": false,
-      "ai_disclosure": null,
-      "is_paratext": false,
-      "is_xpac": false,
-      "primary_topic": {
-        "id": "https://openalex.org/T10399",
-        "display_name": "Hydrocarbon exploration and reservoir analysis",
-        "score": 0.9937000274658203,
-        "subfield": {
-          "id": "https://openalex.org/subfields/1907",
-          "display_name": "Geology"
-        },
-        "field": {
-          "id": "https://openalex.org/fields/19",
-          "display_name": "Earth and Planetary Sciences"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/3",
-          "display_name": "Physical Sciences"
-        }
-      },
-      "topics": [
-        {
-          "id": "https://openalex.org/T10399",
-          "display_name": "Hydrocarbon exploration and reservoir analysis",
-          "score": 0.9937000274658203,
-          "subfield": {
-            "id": "https://openalex.org/subfields/1907",
-            "display_name": "Geology"
-          },
-          "field": {
-            "id": "https://openalex.org/fields/19",
-            "display_name": "Earth and Planetary Sciences"
-          },
-          "domain": {
-            "id": "https://openalex.org/domains/3",
-            "display_name": "Physical Sciences"
-          }
-        },
-        {
-          "id": "https://openalex.org/T13193",
-          "display_name": "Geological Studies and Exploration",
-          "score": 0.002300000051036477,
-          "subfield": {
-            "id": "https://openalex.org/subfields/1907",
-            "display_name": "Geology"
-          },
-          "field": {
-            "id": "https://openalex.org/fields/19",
-            "display_name": "Earth and Planetary Sciences"
-          },
-          "domain": {
-            "id": "https://openalex.org/domains/3",
-            "display_name": "Physical Sciences"
-          }
-        },
-        {
-          "id": "https://openalex.org/T10995",
-          "display_name": "Methane Hydrates and Related Phenomena",
-          "score": 0.0020000000949949026,
-          "subfield": {
-            "id": "https://openalex.org/subfields/2304",
-            "display_name": "Environmental Chemistry"
-          },
-          "field": {
-            "id": "https://openalex.org/fields/23",
-            "display_name": "Environmental Science"
-          },
-          "domain": {
-            "id": "https://openalex.org/domains/3",
-            "display_name": "Physical Sciences"
-          }
-        }
-      ],
-      "keywords": [
-        {
-          "id": "https://openalex.org/keywords/natural-hydrogen",
-          "display_name": "natural hydrogen",
-          "score": 0.9380000233650208
-        },
-        {
-          "id": "https://openalex.org/keywords/white-hydrogen",
-          "display_name": "white hydrogen",
-          "score": 0.8370000123977661
-        },
-        {
-          "id": "https://openalex.org/keywords/hydrogen-exploration",
-          "display_name": "hydrogen exploration",
-          "score": 0.7699999809265137
-        },
-        {
-          "id": "https://openalex.org/keywords/hydrogen-production",
-          "display_name": "hydrogen production",
-          "score": 0.6729999780654907
-        },
-        {
-          "id": "https://openalex.org/keywords/structural-traps",
-          "display_name": "structural traps",
-          "score": 0.9700000286102295
-        },
-        {
-          "id": "https://openalex.org/keywords/subsurface-temperature",
-          "display_name": "subsurface temperature",
-          "score": 0.8539999723434448
-        },
-        {
-          "id": "https://openalex.org/keywords/saudi-arabia",
-          "display_name": "Saudi Arabia",
-          "score": 0.7889999747276306
-        },
-        {
-          "id": "https://openalex.org/keywords/energy-transition",
-          "display_name": "energy transition",
-          "score": 0.5860000252723694
-        },
-        {
-          "id": "https://openalex.org/keywords/carbon-free-energy",
-          "display_name": "carbon-free energy",
-          "score": 0.6800000071525574
-        }
-      ],
-      "concepts": [
-        {
-          "id": "https://openalex.org/C195244886",
-          "wikidata": "https://www.wikidata.org/wiki/Q41493",
-          "display_name": "Ancient history",
-          "level": 1,
-          "score": 0.3557418882846832
-        },
-        {
-          "id": "https://openalex.org/C95457728",
-          "wikidata": "https://www.wikidata.org/wiki/Q309",
-          "display_name": "History",
-          "level": 0,
-          "score": 0.2674834728240967
-        }
-      ],
-      "mesh": [],
-      "locations_count": 1,
-      "locations": [
-        {
-          "id": "doi:10.1515/9783111437040-019",
-          "doi": "https://doi.org/10.1515/9783111437040-019",
-          "is_oa": false,
-          "landing_page_url": "https://doi.org/10.1515/9783111437040-019",
-          "pdf_url": null,
-          "source": {
-            "id": "https://openalex.org/S4306463091",
-            "display_name": "De Gruyter eBooks",
-            "issn_l": null,
-            "issn": null,
-            "is_oa": false,
-            "is_in_doaj": false,
-            "is_core": false,
-            "is_suspected_hijacked": false,
-            "listed_in": [],
-            "host_organization": "https://openalex.org/P4310313990",
-            "host_organization_name": "De Gruyter",
-            "host_organization_lineage": [
-              "https://openalex.org/P4310313990"
-            ],
-            "host_organization_lineage_names": [
-              "De Gruyter"
-            ],
-            "type": "ebook platform"
-          },
-          "license": null,
-          "license_id": null,
-          "version": "publishedVersion",
-          "is_accepted": true,
-          "is_published": true,
-          "raw_source_name": "Natural Hydrogen Systems",
-          "raw_type": "book-chapter"
-        }
-      ],
-      "best_oa_location": null,
-      "sustainable_development_goals": [
-        {
-          "score": 0.9853000044822693,
-          "display_name": "Affordable and clean energy",
-          "id": "https://metadata.un.org/sdg/7"
-        },
-        {
-          "score": 0.9786999821662903,
-          "display_name": "Climate action",
-          "id": "https://metadata.un.org/sdg/13"
-        }
-      ],
-      "study_designs": [],
-      "awards": [],
-      "funders": [],
-      "has_content": {
-        "pdf": false,
-        "grobid_xml": false
-      },
-      "content_urls": null,
-      "referenced_works_count": 53,
-      "referenced_works": [
-        "https://openalex.org/W1523307635",
-        "https://openalex.org/W1929632787",
-        "https://openalex.org/W1963707156",
-        "https://openalex.org/W1975540972",
-        "https://openalex.org/W1990380285",
-        "https://openalex.org/W2002444217",
-        "https://openalex.org/W2009798783",
-        "https://openalex.org/W2032905075",
-        "https://openalex.org/W2036506300",
-        "https://openalex.org/W2053130252",
-        "https://openalex.org/W2055071069",
-        "https://openalex.org/W2065471838",
-        "https://openalex.org/W2085045890",
-        "https://openalex.org/W2087556095",
-        "https://openalex.org/W2095633464",
-        "https://openalex.org/W2125021582",
-        "https://openalex.org/W2134897811",
-        "https://openalex.org/W2166039370",
-        "https://openalex.org/W2292572168",
-        "https://openalex.org/W2462802418",
-        "https://openalex.org/W2516706165",
-        "https://openalex.org/W2557386085",
-        "https://openalex.org/W2768451290",
-        "https://openalex.org/W2898387925",
-        "https://openalex.org/W2939888277",
-        "https://openalex.org/W2944320642",
-        "https://openalex.org/W3006743285",
-        "https://openalex.org/W3010316378",
-        "https://openalex.org/W3136034862",
-        "https://openalex.org/W3172396460",
-        "https://openalex.org/W3175206178",
-        "https://openalex.org/W3196139836",
-        "https://openalex.org/W3203604015",
-        "https://openalex.org/W4224871662",
-        "https://openalex.org/W4281678617",
-        "https://openalex.org/W4285606393",
-        "https://openalex.org/W4288289925",
-        "https://openalex.org/W4321018072",
-        "https://openalex.org/W4323870306",
-        "https://openalex.org/W4380267095",
-        "https://openalex.org/W4385728002",
-        "https://openalex.org/W4386959758",
-        "https://openalex.org/W4387625323",
-        "https://openalex.org/W4388033045",
-        "https://openalex.org/W4388867379",
-        "https://openalex.org/W4389617792",
-        "https://openalex.org/W4390086859",
-        "https://openalex.org/W4390242419",
-        "https://openalex.org/W4390242465",
-        "https://openalex.org/W4396905774",
-        "https://openalex.org/W4398161917",
-        "https://openalex.org/W4402100667",
-        "https://openalex.org/W4403284436"
-      ],
-      "related_works": [
-        "https://openalex.org/W7155060220",
-        "https://openalex.org/W7127119865",
-        "https://openalex.org/W7221508903",
-        "https://openalex.org/W4392187609",
-        "https://openalex.org/W7133126414",
-        "https://openalex.org/W4413461633",
-        "https://openalex.org/W7161474490",
-        "https://openalex.org/W7164504530",
-        "https://openalex.org/W4416537322"
-      ],
-      "abstract_inverted_index": {
-        "2": [
-          33
-        ],
-        "Natural": [
-          0
-        ],
-        "or": [
-          1
-        ],
-        "“white”": [
-          2
-        ],
-        "hydrogen": [
-          3
-        ],
-        "(H₂),": [
-          4
-        ],
-        "a": [
-          5,
-          75,
-          89,
-          155
-        ],
-        "promising": [
-          6,
-          137
-        ],
-        "clean": [
-          7
-        ],
-        "energy": [
-          8,
-          61,
-          183,
-          189
-        ],
-        "source": [
-          9,
-          141
-        ],
-        "with": [
-          10,
-          139
-        ],
-        "the": [
-          11,
-          44,
-          85,
-          148,
-          181
-        ],
-        "potential": [
-          12,
-          90,
-          149
-        ],
-        "to": [
-          13,
-          147,
-          187,
-          194
-        ],
-        "significantly": [
-          14,
-          186
-        ],
-        "reduce": [
-          15
-        ],
-        "carbon": [
-          16
-        ],
-        "emissions,": [
-          17
-        ],
-        "has": [
-          18
-        ],
-        "emerged.": [
-          19
-        ],
-        "While": [
-          20
-        ],
-        "exploration": [
-          21,
-          159
-        ],
-        "efforts": [
-          22,
-          193
-        ],
-        "have": [
-          23
-        ],
-        "traditionally": [
-          24
-        ],
-        "focused": [
-          25
-        ],
-        "on": [
-          26
-        ],
-        "conventional": [
-          27
-        ],
-        "hydrocarbon": [
-          28,
-          38
-        ],
-        "reservoirs,": [
-          29
-        ],
-        "reports": [
-          30
-        ],
-        "of": [
-          31,
-          47
-        ],
-        "H": [
-          32
-        ],
-        "encounters": [
-          34
-        ],
-        "while": [
-          35,
-          100
-        ],
-        "drilling": [
-          36,
-          169
-        ],
-        "for": [
-          37,
-          59,
-          78,
-          157
-        ],
-        "in": [
-          39,
-          53,
-          94,
-          97,
-          175
-        ],
-        "Australia": [
-          40
-        ],
-        "and": [
-          41,
-          43,
-          68,
-          104,
-          112,
-          120,
-          130,
-          145,
-          167,
-          191
-        ],
-        "France": [
-          42
-        ],
-        "recent": [
-          45
-        ],
-        "discovery": [
-          46
-        ],
-        "natural": [
-          48,
-          50,
-          79,
-          172
-        ],
-        "H₂": [
-          49,
-          51,
-          80,
-          91,
-          95,
-          116,
-          118,
-          173
-        ],
-        "accumulations": [
-          52,
-          96
-        ],
-        "Mali": [
-          54
-        ],
-        "point": [
-          55
-        ],
-        "toward": [
-          56
-        ],
-        "new": [
-          57
-        ],
-        "possibilities": [
-          58
-        ],
-        "carbon-free": [
-          60
-        ],
-        "production.": [
-          62
-        ],
-        "With": [
-          63
-        ],
-        "its": [
-          64,
-          188
-        ],
-        "vast": [
-          65
-        ],
-        "geological": [
-          66,
-          103
-        ],
-        "diversity": [
-          67
-        ],
-        "unique": [
-          69
-        ],
-        "tectonic": [
-          70
-        ],
-        "setting,": [
-          71
-        ],
-        "Saudi": [
-          72,
-          98,
-          176
-        ],
-        "Arabia": [
-          73,
-          177
-        ],
-        "presents": [
-          74
-        ],
-        "compelling": [
-          76
-        ],
-        "prospect": [
-          77
-        ],
-        "exploration.": [
-          81
-        ],
-        "This": [
-          82,
-          152
-        ],
-        "study": [
-          83
-        ],
-        "discusses": [
-          84
-        ],
-        "various": [
-          86
-        ],
-        "elements": [
-          87
-        ],
-        "comprising": [
-          88
-        ],
-        "System": [
-          92
-        ],
-        "resulting": [
-          93
-        ],
-        "Arabia,": [
-          99
-        ],
-        "leveraging": [
-          101
-        ],
-        "existing": [
-          102
-        ],
-        "geophysical": [
-          105
-        ],
-        "information.": [
-          106
-        ],
-        "We": [
-          107
-        ],
-        "identify": [
-          108
-        ],
-        "key": [
-          109
-        ],
-        "reservoir-seal": [
-          110
-        ],
-        "pairs": [
-          111
-        ],
-        "regions": [
-          113
-        ],
-        "exhibiting": [
-          114
-        ],
-        "favorable": [
-          115
-        ],
-        "generation": [
-          117,
-          119
-        ],
-        "entrapment": [
-          121,
-          122
-        ],
-        "conditions": [
-          123
-        ],
-        "by": [
-          124
-        ],
-        "integrating": [
-          125
-        ],
-        "relevant": [
-          126
-        ],
-        "maps,": [
-          127
-        ],
-        "cross": [
-          128
-        ],
-        "sections,": [
-          129
-        ],
-        "subsurface": [
-          131
-        ],
-        "temperature": [
-          132
-        ],
-        "estimates.": [
-          133
-        ],
-        "Our": [
-          134
-        ],
-        "analysis": [
-          135
-        ],
-        "highlights": [
-          136
-        ],
-        "areas": [
-          138
-        ],
-        "ophiolitic": [
-          140
-        ],
-        "rocks,": [
-          142
-        ],
-        "structural": [
-          143
-        ],
-        "traps,": [
-          144
-        ],
-        "proximity": [
-          146
-        ],
-        "kitchen": [
-          150
-        ],
-        "areas.": [
-          151
-        ],
-        "assessment": [
-          153
-        ],
-        "is": [
-          154
-        ],
-        "foundation": [
-          156
-        ],
-        "future": [
-          158
-        ],
-        "efforts,": [
-          160
-        ],
-        "guiding": [
-          161
-        ],
-        "targeted": [
-          162
-        ],
-        "field": [
-          163
-        ],
-        "surveys,": [
-          164
-        ],
-        "geochemical": [
-          165
-        ],
-        "sampling,": [
-          166
-        ],
-        "exploratory": [
-          168
-        ],
-        "campaigns.": [
-          170
-        ],
-        "Identifying": [
-          171
-        ],
-        "resources": [
-          174
-        ],
-        "could": [
-          178
-        ],
-        "profoundly": [
-          179
-        ],
-        "impact": [
-          180
-        ],
-        "nation’s": [
-          182
-        ],
-        "landscape,": [
-          184
-        ],
-        "contributing": [
-          185
-        ],
-        "transition": [
-          190
-        ],
-        "global": [
-          192
-        ],
-        "combat": [
-          195
-        ],
-        "climate": [
-          196
-        ],
-        "change.": [
-          197
-        ]
-      },
-      "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4412890921",
-      "counts_by_year": [
-        {
-          "year": 2026,
-          "cited_by_count": 1
-        }
-      ],
-      "updated_date": "2026-12-18T07:30:05.520858",
-      "created_date": "2025-10-10T00:00:00"
-    },
-    {
       "id": "https://openalex.org/W4413307018",
       "doi": "https://doi.org/10.1038/s41598-025-15888-8",
       "title": "Contact morphology of sand particles in dunes",
@@ -30104,6 +29078,1032 @@
       "created_date": "2025-10-10T00:00:00"
     },
     {
+      "id": "https://openalex.org/W4412890921",
+      "doi": "https://doi.org/10.1515/9783111437040-019",
+      "title": "513Chapter 19 Various elements of a potential hydrogen system in Saudi Arabia",
+      "display_name": "513Chapter 19 Various elements of a potential hydrogen system in Saudi Arabia",
+      "alternate_titles": [],
+      "publication_year": 2025,
+      "publication_date": "2025-03-29",
+      "publication_date_precision": "day",
+      "ids": {
+        "openalex": "https://openalex.org/W4412890921",
+        "doi": "https://doi.org/10.1515/9783111437040-019"
+      },
+      "language": "en",
+      "primary_location": {
+        "id": "doi:10.1515/9783111437040-019",
+        "doi": "https://doi.org/10.1515/9783111437040-019",
+        "is_oa": false,
+        "landing_page_url": "https://doi.org/10.1515/9783111437040-019",
+        "pdf_url": null,
+        "source": {
+          "id": "https://openalex.org/S4306463091",
+          "display_name": "De Gruyter eBooks",
+          "issn_l": null,
+          "issn": null,
+          "is_oa": false,
+          "is_in_doaj": false,
+          "is_core": false,
+          "is_suspected_hijacked": false,
+          "listed_in": [],
+          "host_organization": "https://openalex.org/P4310313990",
+          "host_organization_name": "De Gruyter",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310313990"
+          ],
+          "host_organization_lineage_names": [
+            "De Gruyter"
+          ],
+          "type": "ebook platform"
+        },
+        "license": null,
+        "license_id": null,
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Natural Hydrogen Systems",
+        "raw_type": "book-chapter"
+      },
+      "parent_works": [
+        {
+          "id": "https://openalex.org/W4412891011",
+          "display_name": "Natural Hydrogen Systems: Properties, Occurrences, Generation Mechanisms, Exploration, Storage and Transportation",
+          "link_type": "subwork"
+        }
+      ],
+      "lineage": [
+        "https://openalex.org/W4412890921",
+        "https://openalex.org/W4412891011"
+      ],
+      "child_works_count": 0,
+      "pull_notice_works": [],
+      "type": "book-chapter",
+      "is_traditional": true,
+      "indexed_in": [
+        "crossref"
+      ],
+      "open_access": {
+        "is_oa": false,
+        "oa_status": "closed",
+        "oa_url": null,
+        "any_repository_has_fulltext": false
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5000790686",
+            "display_name": "Manzar Fawad",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0001-6835-7442",
+            "observed_orcids": [
+              "https://orcid.org/0000-0001-6835-7442"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I134085113",
+              "display_name": "King Fahd University of Petroleum and Minerals",
+              "ror": "https://ror.org/03yez3163",
+              "country_code": "SA",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I134085113"
+              ]
+            }
+          ],
+          "countries": [
+            "SA"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Manzar Fawad",
+          "raw_affiliation_strings": [
+            "Center for Integrative Petroleum Research, King Fahd University of Petroleum and Minerals , Building 78, Academic Belt Road , Dhahran , Saudi Arabia ,"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Center for Integrative Petroleum Research, King Fahd University of Petroleum and Minerals , Building 78, Academic Belt Road , Dhahran , Saudi Arabia ,",
+              "institution_ids": [
+                "https://openalex.org/I134085113"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5011750653",
+            "display_name": "Scott Andrew Whattam",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0001-9193-9002",
+            "observed_orcids": [
+              "https://orcid.org/0000-0001-9193-9002"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I134085113",
+              "display_name": "King Fahd University of Petroleum and Minerals",
+              "ror": "https://ror.org/03yez3163",
+              "country_code": "SA",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I134085113"
+              ]
+            }
+          ],
+          "countries": [
+            "SA"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Scott Andrew Whattam",
+          "raw_affiliation_strings": [
+            "Department of Geosciences, King Fahd University of Petroleum and Minerals , 4615, Tihama St., Rawdah Courts , Dhahran , Saudi Arabia , ,"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Department of Geosciences, King Fahd University of Petroleum and Minerals , 4615, Tihama St., Rawdah Courts , Dhahran , Saudi Arabia , ,",
+              "institution_ids": [
+                "https://openalex.org/I134085113"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "middle",
+          "author": {
+            "id": "https://openalex.org/A5035537771",
+            "display_name": "Abdullah Alqubalee",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-0543-9026",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-0543-9026"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I134085113",
+              "display_name": "King Fahd University of Petroleum and Minerals",
+              "ror": "https://ror.org/03yez3163",
+              "country_code": "SA",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I134085113"
+              ]
+            }
+          ],
+          "countries": [
+            "SA"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Abdullah Alqubalee",
+          "raw_affiliation_strings": [
+            "Center for Integrative Petroleum Research, King Fahd University of Petroleum and Minerals , Building 78, Academic Belt Road , Dhahran , Saudi Arabia ,"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Center for Integrative Petroleum Research, King Fahd University of Petroleum and Minerals , Building 78, Academic Belt Road , Dhahran , Saudi Arabia ,",
+              "institution_ids": [
+                "https://openalex.org/I134085113"
+              ]
+            }
+          ]
+        },
+        {
+          "author_position": "last",
+          "author": {
+            "id": "https://openalex.org/A5059738250",
+            "display_name": "Ahmed Zarzor Al-Yaseri",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0001-9094-1258",
+            "observed_orcids": [
+              "https://orcid.org/0000-0001-9094-1258"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I134085113",
+              "display_name": "King Fahd University of Petroleum and Minerals",
+              "ror": "https://ror.org/03yez3163",
+              "country_code": "SA",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I134085113"
+              ]
+            }
+          ],
+          "countries": [
+            "SA"
+          ],
+          "is_corresponding": false,
+          "contributor_roles": [],
+          "raw_author_name": "Ahmed Al-Yaseri",
+          "raw_affiliation_strings": [
+            "Center for Integrative Petroleum Research, King Fahd University of Petroleum and Minerals , Building 78, Academic Belt Road , Dhahran , Saudi Arabia ,"
+          ],
+          "raw_orcid": null,
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Center for Integrative Petroleum Research, King Fahd University of Petroleum and Minerals , Building 78, Academic Belt Road , Dhahran , Saudi Arabia ,",
+              "institution_ids": [
+                "https://openalex.org/I134085113"
+              ]
+            }
+          ]
+        }
+      ],
+      "institutions": [],
+      "countries_distinct_count": 1,
+      "institutions_distinct_count": 1,
+      "corresponding_author_ids": [],
+      "corresponding_institution_ids": [
+        "https://openalex.org/I134085113"
+      ],
+      "apc_list": null,
+      "apc_paid": null,
+      "fwci": 1.1601,
+      "is_authors_truncated": false,
+      "has_fulltext": false,
+      "cited_by_count": 1,
+      "reviewed_by_count": 0,
+      "citation_normalized_percentile": {
+        "value": 0.72972973,
+        "is_in_top_1_percent": false,
+        "is_in_top_10_percent": false
+      },
+      "cited_by_percentile_year": {
+        "min": 68,
+        "max": 77
+      },
+      "biblio": {
+        "volume": null,
+        "issue": null,
+        "first_page": "513",
+        "last_page": "536"
+      },
+      "is_retracted": false,
+      "is_pulled": false,
+      "has_ai_disclosure": false,
+      "ai_disclosure": null,
+      "is_paratext": false,
+      "is_xpac": false,
+      "primary_topic": {
+        "id": "https://openalex.org/T10399",
+        "display_name": "Hydrocarbon exploration and reservoir analysis",
+        "score": 0.9937000274658203,
+        "subfield": {
+          "id": "https://openalex.org/subfields/1907",
+          "display_name": "Geology"
+        },
+        "field": {
+          "id": "https://openalex.org/fields/19",
+          "display_name": "Earth and Planetary Sciences"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/3",
+          "display_name": "Physical Sciences"
+        }
+      },
+      "topics": [
+        {
+          "id": "https://openalex.org/T10399",
+          "display_name": "Hydrocarbon exploration and reservoir analysis",
+          "score": 0.9937000274658203,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1907",
+            "display_name": "Geology"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/19",
+            "display_name": "Earth and Planetary Sciences"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        },
+        {
+          "id": "https://openalex.org/T13193",
+          "display_name": "Geological Studies and Exploration",
+          "score": 0.002300000051036477,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1907",
+            "display_name": "Geology"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/19",
+            "display_name": "Earth and Planetary Sciences"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        },
+        {
+          "id": "https://openalex.org/T10995",
+          "display_name": "Methane Hydrates and Related Phenomena",
+          "score": 0.0020000000949949026,
+          "subfield": {
+            "id": "https://openalex.org/subfields/2304",
+            "display_name": "Environmental Chemistry"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/23",
+            "display_name": "Environmental Science"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        }
+      ],
+      "keywords": [
+        {
+          "id": "https://openalex.org/keywords/natural-hydrogen",
+          "display_name": "natural hydrogen",
+          "score": 0.9380000233650208
+        },
+        {
+          "id": "https://openalex.org/keywords/white-hydrogen",
+          "display_name": "white hydrogen",
+          "score": 0.8370000123977661
+        },
+        {
+          "id": "https://openalex.org/keywords/hydrogen-exploration",
+          "display_name": "hydrogen exploration",
+          "score": 0.7699999809265137
+        },
+        {
+          "id": "https://openalex.org/keywords/hydrogen-production",
+          "display_name": "hydrogen production",
+          "score": 0.6729999780654907
+        },
+        {
+          "id": "https://openalex.org/keywords/structural-traps",
+          "display_name": "structural traps",
+          "score": 0.9700000286102295
+        },
+        {
+          "id": "https://openalex.org/keywords/subsurface-temperature",
+          "display_name": "subsurface temperature",
+          "score": 0.8539999723434448
+        },
+        {
+          "id": "https://openalex.org/keywords/saudi-arabia",
+          "display_name": "Saudi Arabia",
+          "score": 0.7889999747276306
+        },
+        {
+          "id": "https://openalex.org/keywords/energy-transition",
+          "display_name": "energy transition",
+          "score": 0.5860000252723694
+        },
+        {
+          "id": "https://openalex.org/keywords/carbon-free-energy",
+          "display_name": "carbon-free energy",
+          "score": 0.6800000071525574
+        }
+      ],
+      "concepts": [
+        {
+          "id": "https://openalex.org/C195244886",
+          "wikidata": "https://www.wikidata.org/wiki/Q41493",
+          "display_name": "Ancient history",
+          "level": 1,
+          "score": 0.3557418882846832
+        },
+        {
+          "id": "https://openalex.org/C95457728",
+          "wikidata": "https://www.wikidata.org/wiki/Q309",
+          "display_name": "History",
+          "level": 0,
+          "score": 0.2674834728240967
+        }
+      ],
+      "mesh": [],
+      "locations_count": 1,
+      "locations": [
+        {
+          "id": "doi:10.1515/9783111437040-019",
+          "doi": "https://doi.org/10.1515/9783111437040-019",
+          "is_oa": false,
+          "landing_page_url": "https://doi.org/10.1515/9783111437040-019",
+          "pdf_url": null,
+          "source": {
+            "id": "https://openalex.org/S4306463091",
+            "display_name": "De Gruyter eBooks",
+            "issn_l": null,
+            "issn": null,
+            "is_oa": false,
+            "is_in_doaj": false,
+            "is_core": false,
+            "is_suspected_hijacked": false,
+            "listed_in": [],
+            "host_organization": "https://openalex.org/P4310313990",
+            "host_organization_name": "De Gruyter",
+            "host_organization_lineage": [
+              "https://openalex.org/P4310313990"
+            ],
+            "host_organization_lineage_names": [
+              "De Gruyter"
+            ],
+            "type": "ebook platform"
+          },
+          "license": null,
+          "license_id": null,
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true,
+          "raw_source_name": "Natural Hydrogen Systems",
+          "raw_type": "book-chapter"
+        }
+      ],
+      "best_oa_location": null,
+      "sustainable_development_goals": [
+        {
+          "display_name": "Affordable and clean energy",
+          "score": 0.9853000044822693,
+          "id": "https://metadata.un.org/sdg/7"
+        },
+        {
+          "display_name": "Climate action",
+          "score": 0.9786999821662903,
+          "id": "https://metadata.un.org/sdg/13"
+        }
+      ],
+      "study_designs": [],
+      "awards": [],
+      "funders": [],
+      "has_content": {
+        "pdf": false,
+        "grobid_xml": false
+      },
+      "content_urls": null,
+      "referenced_works_count": 53,
+      "referenced_works": [
+        "https://openalex.org/W1523307635",
+        "https://openalex.org/W1929632787",
+        "https://openalex.org/W1963707156",
+        "https://openalex.org/W1975540972",
+        "https://openalex.org/W1990380285",
+        "https://openalex.org/W2002444217",
+        "https://openalex.org/W2009798783",
+        "https://openalex.org/W2032905075",
+        "https://openalex.org/W2036506300",
+        "https://openalex.org/W2053130252",
+        "https://openalex.org/W2055071069",
+        "https://openalex.org/W2065471838",
+        "https://openalex.org/W2085045890",
+        "https://openalex.org/W2087556095",
+        "https://openalex.org/W2095633464",
+        "https://openalex.org/W2125021582",
+        "https://openalex.org/W2134897811",
+        "https://openalex.org/W2166039370",
+        "https://openalex.org/W2292572168",
+        "https://openalex.org/W2462802418",
+        "https://openalex.org/W2516706165",
+        "https://openalex.org/W2557386085",
+        "https://openalex.org/W2768451290",
+        "https://openalex.org/W2898387925",
+        "https://openalex.org/W2939888277",
+        "https://openalex.org/W2944320642",
+        "https://openalex.org/W3006743285",
+        "https://openalex.org/W3010316378",
+        "https://openalex.org/W3136034862",
+        "https://openalex.org/W3172396460",
+        "https://openalex.org/W3175206178",
+        "https://openalex.org/W3196139836",
+        "https://openalex.org/W3203604015",
+        "https://openalex.org/W4224871662",
+        "https://openalex.org/W4281678617",
+        "https://openalex.org/W4285606393",
+        "https://openalex.org/W4288289925",
+        "https://openalex.org/W4321018072",
+        "https://openalex.org/W4323870306",
+        "https://openalex.org/W4380267095",
+        "https://openalex.org/W4385728002",
+        "https://openalex.org/W4386959758",
+        "https://openalex.org/W4387625323",
+        "https://openalex.org/W4388033045",
+        "https://openalex.org/W4388867379",
+        "https://openalex.org/W4389617792",
+        "https://openalex.org/W4390086859",
+        "https://openalex.org/W4390242419",
+        "https://openalex.org/W4390242465",
+        "https://openalex.org/W4396905774",
+        "https://openalex.org/W4398161917",
+        "https://openalex.org/W4402100667",
+        "https://openalex.org/W4403284436"
+      ],
+      "related_works": [
+        "https://openalex.org/W7155060220",
+        "https://openalex.org/W7127119865",
+        "https://openalex.org/W7221508903",
+        "https://openalex.org/W4392187609",
+        "https://openalex.org/W7133126414",
+        "https://openalex.org/W4413461633",
+        "https://openalex.org/W7161474490",
+        "https://openalex.org/W7164504530",
+        "https://openalex.org/W4416537322"
+      ],
+      "abstract_inverted_index": {
+        "2": [
+          33
+        ],
+        "Natural": [
+          0
+        ],
+        "or": [
+          1
+        ],
+        "“white”": [
+          2
+        ],
+        "hydrogen": [
+          3
+        ],
+        "(H₂),": [
+          4
+        ],
+        "a": [
+          5,
+          75,
+          89,
+          155
+        ],
+        "promising": [
+          6,
+          137
+        ],
+        "clean": [
+          7
+        ],
+        "energy": [
+          8,
+          61,
+          183,
+          189
+        ],
+        "source": [
+          9,
+          141
+        ],
+        "with": [
+          10,
+          139
+        ],
+        "the": [
+          11,
+          44,
+          85,
+          148,
+          181
+        ],
+        "potential": [
+          12,
+          90,
+          149
+        ],
+        "to": [
+          13,
+          147,
+          187,
+          194
+        ],
+        "significantly": [
+          14,
+          186
+        ],
+        "reduce": [
+          15
+        ],
+        "carbon": [
+          16
+        ],
+        "emissions,": [
+          17
+        ],
+        "has": [
+          18
+        ],
+        "emerged.": [
+          19
+        ],
+        "While": [
+          20
+        ],
+        "exploration": [
+          21,
+          159
+        ],
+        "efforts": [
+          22,
+          193
+        ],
+        "have": [
+          23
+        ],
+        "traditionally": [
+          24
+        ],
+        "focused": [
+          25
+        ],
+        "on": [
+          26
+        ],
+        "conventional": [
+          27
+        ],
+        "hydrocarbon": [
+          28,
+          38
+        ],
+        "reservoirs,": [
+          29
+        ],
+        "reports": [
+          30
+        ],
+        "of": [
+          31,
+          47
+        ],
+        "H": [
+          32
+        ],
+        "encounters": [
+          34
+        ],
+        "while": [
+          35,
+          100
+        ],
+        "drilling": [
+          36,
+          169
+        ],
+        "for": [
+          37,
+          59,
+          78,
+          157
+        ],
+        "in": [
+          39,
+          53,
+          94,
+          97,
+          175
+        ],
+        "Australia": [
+          40
+        ],
+        "and": [
+          41,
+          43,
+          68,
+          104,
+          112,
+          120,
+          130,
+          145,
+          167,
+          191
+        ],
+        "France": [
+          42
+        ],
+        "recent": [
+          45
+        ],
+        "discovery": [
+          46
+        ],
+        "natural": [
+          48,
+          50,
+          79,
+          172
+        ],
+        "H₂": [
+          49,
+          51,
+          80,
+          91,
+          95,
+          116,
+          118,
+          173
+        ],
+        "accumulations": [
+          52,
+          96
+        ],
+        "Mali": [
+          54
+        ],
+        "point": [
+          55
+        ],
+        "toward": [
+          56
+        ],
+        "new": [
+          57
+        ],
+        "possibilities": [
+          58
+        ],
+        "carbon-free": [
+          60
+        ],
+        "production.": [
+          62
+        ],
+        "With": [
+          63
+        ],
+        "its": [
+          64,
+          188
+        ],
+        "vast": [
+          65
+        ],
+        "geological": [
+          66,
+          103
+        ],
+        "diversity": [
+          67
+        ],
+        "unique": [
+          69
+        ],
+        "tectonic": [
+          70
+        ],
+        "setting,": [
+          71
+        ],
+        "Saudi": [
+          72,
+          98,
+          176
+        ],
+        "Arabia": [
+          73,
+          177
+        ],
+        "presents": [
+          74
+        ],
+        "compelling": [
+          76
+        ],
+        "prospect": [
+          77
+        ],
+        "exploration.": [
+          81
+        ],
+        "This": [
+          82,
+          152
+        ],
+        "study": [
+          83
+        ],
+        "discusses": [
+          84
+        ],
+        "various": [
+          86
+        ],
+        "elements": [
+          87
+        ],
+        "comprising": [
+          88
+        ],
+        "System": [
+          92
+        ],
+        "resulting": [
+          93
+        ],
+        "Arabia,": [
+          99
+        ],
+        "leveraging": [
+          101
+        ],
+        "existing": [
+          102
+        ],
+        "geophysical": [
+          105
+        ],
+        "information.": [
+          106
+        ],
+        "We": [
+          107
+        ],
+        "identify": [
+          108
+        ],
+        "key": [
+          109
+        ],
+        "reservoir-seal": [
+          110
+        ],
+        "pairs": [
+          111
+        ],
+        "regions": [
+          113
+        ],
+        "exhibiting": [
+          114
+        ],
+        "favorable": [
+          115
+        ],
+        "generation": [
+          117,
+          119
+        ],
+        "entrapment": [
+          121,
+          122
+        ],
+        "conditions": [
+          123
+        ],
+        "by": [
+          124
+        ],
+        "integrating": [
+          125
+        ],
+        "relevant": [
+          126
+        ],
+        "maps,": [
+          127
+        ],
+        "cross": [
+          128
+        ],
+        "sections,": [
+          129
+        ],
+        "subsurface": [
+          131
+        ],
+        "temperature": [
+          132
+        ],
+        "estimates.": [
+          133
+        ],
+        "Our": [
+          134
+        ],
+        "analysis": [
+          135
+        ],
+        "highlights": [
+          136
+        ],
+        "areas": [
+          138
+        ],
+        "ophiolitic": [
+          140
+        ],
+        "rocks,": [
+          142
+        ],
+        "structural": [
+          143
+        ],
+        "traps,": [
+          144
+        ],
+        "proximity": [
+          146
+        ],
+        "kitchen": [
+          150
+        ],
+        "areas.": [
+          151
+        ],
+        "assessment": [
+          153
+        ],
+        "is": [
+          154
+        ],
+        "foundation": [
+          156
+        ],
+        "future": [
+          158
+        ],
+        "efforts,": [
+          160
+        ],
+        "guiding": [
+          161
+        ],
+        "targeted": [
+          162
+        ],
+        "field": [
+          163
+        ],
+        "surveys,": [
+          164
+        ],
+        "geochemical": [
+          165
+        ],
+        "sampling,": [
+          166
+        ],
+        "exploratory": [
+          168
+        ],
+        "campaigns.": [
+          170
+        ],
+        "Identifying": [
+          171
+        ],
+        "resources": [
+          174
+        ],
+        "could": [
+          178
+        ],
+        "profoundly": [
+          179
+        ],
+        "impact": [
+          180
+        ],
+        "nation’s": [
+          182
+        ],
+        "landscape,": [
+          184
+        ],
+        "contributing": [
+          185
+        ],
+        "transition": [
+          190
+        ],
+        "global": [
+          192
+        ],
+        "combat": [
+          195
+        ],
+        "climate": [
+          196
+        ],
+        "change.": [
+          197
+        ]
+      },
+      "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W4412890921",
+      "counts_by_year": [
+        {
+          "year": 2026,
+          "cited_by_count": 1
+        }
+      ],
+      "updated_date": "2026-12-18T07:30:05.520858",
+      "created_date": "2025-10-10T00:00:00"
+    },
+    {
       "id": "https://openalex.org/W4309553920",
       "doi": "https://doi.org/10.1007/s00531-022-02261-7",
       "title": "Stable carbon and oxygen isotope records in a Middle Jurassic carbonate sequence: implications for paleoenvironment, and sea-level fluctuation, central Saudi Arabia",
@@ -30777,8 +30777,8 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "score": 0.5351999998092651,
           "display_name": "Climate action",
+          "score": 0.5351999998092651,
           "id": "https://metadata.un.org/sdg/13"
         }
       ],
@@ -32683,13 +32683,13 @@
       "corresponding_institution_ids": [],
       "apc_list": null,
       "apc_paid": null,
-      "fwci": 3.6549,
+      "fwci": 3.6146,
       "is_authors_truncated": false,
       "has_fulltext": false,
       "cited_by_count": 2,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.88366337,
+        "value": 0.88261944,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -37954,8 +37954,8 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "score": 0.5351999998092651,
           "display_name": "Climate action",
+          "score": 0.5351999998092651,
           "id": "https://metadata.un.org/sdg/13"
         }
       ],
@@ -41031,13 +41031,13 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "score": 0.9786999821662903,
           "display_name": "Climate action",
+          "score": 0.9786999821662903,
           "id": "https://metadata.un.org/sdg/13"
         },
         {
-          "score": 0.878000020980835,
           "display_name": "Affordable and clean energy",
+          "score": 0.878000020980835,
           "id": "https://metadata.un.org/sdg/7"
         }
       ],
@@ -43465,8 +43465,8 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "score": 0.5351999998092651,
           "display_name": "Climate action",
+          "score": 0.5351999998092651,
           "id": "https://metadata.un.org/sdg/13"
         }
       ],
@@ -46515,8 +46515,8 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "score": 0.9853000044822693,
           "display_name": "Affordable and clean energy",
+          "score": 0.9853000044822693,
           "id": "https://metadata.un.org/sdg/7"
         }
       ],
@@ -47896,8 +47896,8 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "score": 0.5351999998092651,
           "display_name": "Climate action",
+          "score": 0.5351999998092651,
           "id": "https://metadata.un.org/sdg/13"
         }
       ],
