@@ -530,7 +530,7 @@ export const worksTable: WorkTableRecord[] = [
       "Lamidi Babalola"
     ],
     "title": "Diagenetic Controls on Reservoir Porosity of Aeolian and Fluvial Deposits: A Case Study from Permo-Carboniferous Sandstones of Saudi Arabia",
-    "publicationDate": "2024-01-01",
+    "publicationDate": "2024-01-02",
     "year": 2024,
     "venue": "Arabian Journal for Science and Engineering",
     "citations": 11,
