@@ -155,6 +155,12 @@ export const topicStats: TopicStats[] = [
     "citations": 7
   },
   {
+    "id": "https://openalex.org/T10995",
+    "name": "Methane Hydrates and Related Phenomena",
+    "publications": 1,
+    "citations": 1
+  },
+  {
     "id": "https://openalex.org/T10615",
     "name": "Granular flow and fluidized beds",
     "publications": 1,
@@ -163,12 +169,6 @@ export const topicStats: TopicStats[] = [
   {
     "id": "https://openalex.org/T12383",
     "name": "Aeolian processes and effects",
-    "publications": 1,
-    "citations": 1
-  },
-  {
-    "id": "https://openalex.org/T10995",
-    "name": "Methane Hydrates and Related Phenomena",
     "publications": 1,
     "citations": 1
   },
