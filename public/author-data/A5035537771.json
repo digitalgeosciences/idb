@@ -68,6 +68,7 @@
         ]
       }
     ],
+    "current_institutions": [],
     "topics": [
       {
         "id": "https://openalex.org/T10399",
@@ -191,23 +192,6 @@
         }
       },
       {
-        "id": "https://openalex.org/T10491",
-        "display_name": "Enhanced Oil Recovery Techniques",
-        "value": 0.0000379,
-        "subfield": {
-          "id": "https://openalex.org/subfields/2103",
-          "display_name": "Fuel Technology"
-        },
-        "field": {
-          "id": "https://openalex.org/fields/21",
-          "display_name": "Energy"
-        },
-        "domain": {
-          "id": "https://openalex.org/domains/3",
-          "display_name": "Physical Sciences"
-        }
-      },
-      {
         "id": "https://openalex.org/T12100",
         "display_name": "Advanced Mathematical Modeling in Engineering",
         "value": 0.0000379,
@@ -218,6 +202,23 @@
         "field": {
           "id": "https://openalex.org/fields/26",
           "display_name": "Mathematics"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/3",
+          "display_name": "Physical Sciences"
+        }
+      },
+      {
+        "id": "https://openalex.org/T10491",
+        "display_name": "Enhanced Oil Recovery Techniques",
+        "value": 0.0000378,
+        "subfield": {
+          "id": "https://openalex.org/subfields/2103",
+          "display_name": "Fuel Technology"
+        },
+        "field": {
+          "id": "https://openalex.org/fields/21",
+          "display_name": "Energy"
         },
         "domain": {
           "id": "https://openalex.org/domains/3",
@@ -353,7 +354,7 @@
     "works_api_url": "https://api.openalex.org/works?filter=author.id:A5035537771",
     "awards_count": 0,
     "awards_api_url": "https://api.openalex.org/awards?filter=investigators.author.id:A5035537771",
-    "updated_date": "2026-12-29T07:46:16",
+    "updated_date": "2026-12-31T07:32:10",
     "created_date": "2017-06-05T00:00:00"
   },
   "works": [
@@ -2254,6 +2255,7 @@
             "jufo-1",
             "ki-jl-1",
             "norway-1",
+            "oaj",
             "oarl",
             "poland-70",
             "russia-white-list-1",
@@ -2329,17 +2331,10 @@
           "contributor_roles": [],
           "raw_author_name": "Mahmoud Elsayed",
           "raw_affiliation_strings": [
-            "King Fahd University of Petroleum and Minerals, College of Petroleum Engineering and Geosciences, Dhahran, Kingdom of Saudi Arabia, 31261",
             "Department of Petroleum Engineering, King Fahd University of Petroleum and Minerals, College of Petroleum Engineering and Geosciences, Dhahran 31261, Kingdom of Saudi Arabia"
           ],
           "raw_orcid": null,
           "affiliations": [
-            {
-              "raw_affiliation_string": "King Fahd University of Petroleum and Minerals, College of Petroleum Engineering and Geosciences, Dhahran, Kingdom of Saudi Arabia, 31261",
-              "institution_ids": [
-                "https://openalex.org/I134085113"
-              ]
-            },
             {
               "raw_affiliation_string": "Department of Petroleum Engineering, King Fahd University of Petroleum and Minerals, College of Petroleum Engineering and Geosciences, Dhahran 31261, Kingdom of Saudi Arabia",
               "institution_ids": [
@@ -2379,17 +2374,10 @@
           "contributor_roles": [],
           "raw_author_name": "Guenther Glatz",
           "raw_affiliation_strings": [
-            "King Fahd University of Petroleum and Minerals, College of Petroleum Engineering and Geosciences, Dhahran, Kingdom of Saudi Arabia, 31261",
             "Department of Petroleum Engineering, King Fahd University of Petroleum and Minerals, College of Petroleum Engineering and Geosciences, Dhahran 31261, Kingdom of Saudi Arabia"
           ],
           "raw_orcid": null,
           "affiliations": [
-            {
-              "raw_affiliation_string": "King Fahd University of Petroleum and Minerals, College of Petroleum Engineering and Geosciences, Dhahran, Kingdom of Saudi Arabia, 31261",
-              "institution_ids": [
-                "https://openalex.org/I134085113"
-              ]
-            },
             {
               "raw_affiliation_string": "Department of Petroleum Engineering, King Fahd University of Petroleum and Minerals, College of Petroleum Engineering and Geosciences, Dhahran 31261, Kingdom of Saudi Arabia",
               "institution_ids": [
@@ -2429,17 +2417,10 @@
           "contributor_roles": [],
           "raw_author_name": "Ammar El-Husseiny",
           "raw_affiliation_strings": [
-            "King Fahd University of Petroleum and Minerals, College of Petroleum Engineering and Geosciences, Dhahran, Kingdom of Saudi Arabia, 31261",
             "Department of Geosciences, King Fahd University of Petroleum and Minerals, College of Petroleum Engineering and Geosciences, Dhahran 31261, Kingdom of Saudi Arabia"
           ],
           "raw_orcid": "https://orcid.org/0000-0001-5762-6109",
           "affiliations": [
-            {
-              "raw_affiliation_string": "King Fahd University of Petroleum and Minerals, College of Petroleum Engineering and Geosciences, Dhahran, Kingdom of Saudi Arabia, 31261",
-              "institution_ids": [
-                "https://openalex.org/I134085113"
-              ]
-            },
             {
               "raw_affiliation_string": "Department of Geosciences, King Fahd University of Petroleum and Minerals, College of Petroleum Engineering and Geosciences, Dhahran 31261, Kingdom of Saudi Arabia",
               "institution_ids": [
@@ -2479,17 +2460,10 @@
           "contributor_roles": [],
           "raw_author_name": "Abdullah Alqubalee",
           "raw_affiliation_strings": [
-            "King Fahd University of Petroleum and Minerals, College of Petroleum Engineering and Geosciences, Dhahran, Kingdom of Saudi Arabia, 31261",
             "Center for Integrative Petroleum Research, King Fahd University of Petroleum and Minerals, College of Petroleum Engineering and Geosciences, Dhahran 31261, Kingdom of Saudi Arabia"
           ],
           "raw_orcid": null,
           "affiliations": [
-            {
-              "raw_affiliation_string": "King Fahd University of Petroleum and Minerals, College of Petroleum Engineering and Geosciences, Dhahran, Kingdom of Saudi Arabia, 31261",
-              "institution_ids": [
-                "https://openalex.org/I134085113"
-              ]
-            },
             {
               "raw_affiliation_string": "Center for Integrative Petroleum Research, King Fahd University of Petroleum and Minerals, College of Petroleum Engineering and Geosciences, Dhahran 31261, Kingdom of Saudi Arabia",
               "institution_ids": [
@@ -2529,17 +2503,10 @@
           "contributor_roles": [],
           "raw_author_name": "Abdulrauf Adebayo",
           "raw_affiliation_strings": [
-            "King Fahd University of Petroleum and Minerals, College of Petroleum Engineering and Geosciences, Dhahran, Kingdom of Saudi Arabia, 31261",
             "Center for Integrative Petroleum Research, King Fahd University of Petroleum and Minerals, College of Petroleum Engineering and Geosciences, Dhahran 31261, Kingdom of Saudi Arabia"
           ],
           "raw_orcid": null,
           "affiliations": [
-            {
-              "raw_affiliation_string": "King Fahd University of Petroleum and Minerals, College of Petroleum Engineering and Geosciences, Dhahran, Kingdom of Saudi Arabia, 31261",
-              "institution_ids": [
-                "https://openalex.org/I134085113"
-              ]
-            },
             {
               "raw_affiliation_string": "Center for Integrative Petroleum Research, King Fahd University of Petroleum and Minerals, College of Petroleum Engineering and Geosciences, Dhahran 31261, Kingdom of Saudi Arabia",
               "institution_ids": [
@@ -2579,17 +2546,10 @@
           "contributor_roles": [],
           "raw_author_name": "Karem Al-Garadi",
           "raw_affiliation_strings": [
-            "King Fahd University of Petroleum and Minerals, College of Petroleum Engineering and Geosciences, Dhahran, Kingdom of Saudi Arabia, 31261",
             "Department of Petroleum Engineering, King Fahd University of Petroleum and Minerals, College of Petroleum Engineering and Geosciences, Dhahran 31261, Kingdom of Saudi Arabia"
           ],
           "raw_orcid": null,
           "affiliations": [
-            {
-              "raw_affiliation_string": "King Fahd University of Petroleum and Minerals, College of Petroleum Engineering and Geosciences, Dhahran, Kingdom of Saudi Arabia, 31261",
-              "institution_ids": [
-                "https://openalex.org/I134085113"
-              ]
-            },
             {
               "raw_affiliation_string": "Department of Petroleum Engineering, King Fahd University of Petroleum and Minerals, College of Petroleum Engineering and Geosciences, Dhahran 31261, Kingdom of Saudi Arabia",
               "institution_ids": [
@@ -2629,17 +2589,10 @@
           "contributor_roles": [],
           "raw_author_name": "Mohamed Mahmoud",
           "raw_affiliation_strings": [
-            "King Fahd University of Petroleum and Minerals, College of Petroleum Engineering and Geosciences, Dhahran, Kingdom of Saudi Arabia, 31261",
             "Department of Petroleum Engineering, King Fahd University of Petroleum and Minerals, College of Petroleum Engineering and Geosciences, Dhahran 31261, Kingdom of Saudi Arabia"
           ],
           "raw_orcid": "https://orcid.org/0000-0002-4395-9567",
           "affiliations": [
-            {
-              "raw_affiliation_string": "King Fahd University of Petroleum and Minerals, College of Petroleum Engineering and Geosciences, Dhahran, Kingdom of Saudi Arabia, 31261",
-              "institution_ids": [
-                "https://openalex.org/I134085113"
-              ]
-            },
             {
               "raw_affiliation_string": "Department of Petroleum Engineering, King Fahd University of Petroleum and Minerals, College of Petroleum Engineering and Geosciences, Dhahran 31261, Kingdom of Saudi Arabia",
               "institution_ids": [
@@ -2668,13 +2621,13 @@
         "currency": "USD",
         "value_usd": 750
       },
-      "fwci": 2.1345,
+      "fwci": 2.1337,
       "is_authors_truncated": false,
       "has_fulltext": true,
       "cited_by_count": 44,
       "reviewed_by_count": 0,
       "citation_normalized_percentile": {
-        "value": 0.8782499,
+        "value": 0.87826171,
         "is_in_top_1_percent": false,
         "is_in_top_10_percent": false
       },
@@ -2936,6 +2889,7 @@
               "jufo-1",
               "ki-jl-1",
               "norway-1",
+              "oaj",
               "oarl",
               "poland-70",
               "russia-white-list-1",
@@ -3079,6 +3033,7 @@
             "jufo-1",
             "ki-jl-1",
             "norway-1",
+            "oaj",
             "oarl",
             "poland-70",
             "russia-white-list-1",
@@ -3964,7 +3919,7 @@
           "cited_by_count": 1
         }
       ],
-      "updated_date": "2026-12-29T07:05:21.630693",
+      "updated_date": "2026-12-31T06:48:58.149507",
       "created_date": "2020-03-23T00:00:00"
     },
     {
@@ -28257,13 +28212,13 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "score": 0.9853000044822693,
           "display_name": "Affordable and clean energy",
+          "score": 0.9853000044822693,
           "id": "https://metadata.un.org/sdg/7"
         },
         {
-          "score": 0.9786999821662903,
           "display_name": "Climate action",
+          "score": 0.9786999821662903,
           "id": "https://metadata.un.org/sdg/13"
         }
       ],
@@ -30777,8 +30732,8 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "score": 0.5351999998092651,
           "display_name": "Climate action",
+          "score": 0.5351999998092651,
           "id": "https://metadata.un.org/sdg/13"
         }
       ],
@@ -37954,8 +37909,8 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "score": 0.5351999998092651,
           "display_name": "Climate action",
+          "score": 0.5351999998092651,
           "id": "https://metadata.un.org/sdg/13"
         }
       ],
@@ -41031,13 +40986,13 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "score": 0.9786999821662903,
           "display_name": "Climate action",
+          "score": 0.9786999821662903,
           "id": "https://metadata.un.org/sdg/13"
         },
         {
-          "score": 0.878000020980835,
           "display_name": "Affordable and clean energy",
+          "score": 0.878000020980835,
           "id": "https://metadata.un.org/sdg/7"
         }
       ],
@@ -43465,8 +43420,8 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "score": 0.5351999998092651,
           "display_name": "Climate action",
+          "score": 0.5351999998092651,
           "id": "https://metadata.un.org/sdg/13"
         }
       ],
@@ -46515,8 +46470,8 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "score": 0.9853000044822693,
           "display_name": "Affordable and clean energy",
+          "score": 0.9853000044822693,
           "id": "https://metadata.un.org/sdg/7"
         }
       ],
@@ -47896,8 +47851,8 @@
       "best_oa_location": null,
       "sustainable_development_goals": [
         {
-          "score": 0.5351999998092651,
           "display_name": "Climate action",
+          "score": 0.5351999998092651,
           "id": "https://metadata.un.org/sdg/13"
         }
       ],
